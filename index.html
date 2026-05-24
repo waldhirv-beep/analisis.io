@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante - Sabor y Tradición</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navegacion">
+        <div class="logo">YUYU MICHELIN XD </div>
+        <ul class="enlaces" id="enlaces">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#menu">Menú</a></li>
+            <li><a href="#reserva">Reservas</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <div class="menu-icono" id="menuIcono">☰</div>
+    </nav>
+
+    <header class="principal" id="inicio">
+        <div class="contenido-principal">
+            <h1>Bienvenidos</h1>
+            <p>La mejor comida casera y tradicional</p>
+            <a href="#reserva" class="boton">Reservar Mesa</a>
+        </div>
+    </header>
+
+    <section class="seccion" id="menu">
+        <h2>Nuestra Carta</h2>
+        <div class="grid-menu">
+
+            <div class="item-menu">
+                <h3>Ceviche de Pescado</h3>
+                <p>Pescado fresco, limón, ají y cebolla.</p>
+                <span class="precio">S/ 30.00</span>
+            </div>
+
+            <div class="item-menu">
+                <h3>Lomo Saltado</h3>
+                <p>Carne, tomate, cebolla, papas y arroz.</p>
+                <span class="precio">S/ 35.00</span>
+            </div>
+
+            <div class="item-menu">
+                <h3>Arroz con Pollo</h3>
+                <p>Arroz sazonado con pollo y verduras.</p>
+                <span class="precio">S/ 25.00</span>
+            </div>
+
+            <div class="item-menu">
+                <h3>Postre Casero</h3>
+                <p>Variedad de postres del día.</p>
+                <span class="precio">S/ 12.00</span>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="seccion fondo-claro" id="reserva">
+        <h2>Reserva tu Mesa</h2>
+        <form id="formularioReserva" class="formulario">
+            <input type="text" placeholder="Tu nombre" required>
+            <input type="tel" placeholder="Tu teléfono" required>
+            <input type="date" required>
+            <input type="time" required>
+            <button type="submit" class="boton">Enviar Reserva</button>
+        </form>
+    </section>
+
+    <section class="seccion" id="contacto">
+        <h2>Contacto y Ubicación</h2>
+        <div class="info-contacto">
+            <p><strong>Dirección:</strong> Av.Garcilaso ,Cusco</p>
+            <p><strong>Teléfono:</strong> 961 222 779</p>
+            <p><strong>Horario:</strong> Lun - Dom: 11:00 am - 10:00 pm</p>
+            <a href="https://wa.me/51961222779" target="_blank" class="boton verde">Escribir por WhatsApp</a>
+        </div>
+    </section>
+
+    <footer class="pie">
+        <p>&copy; 2026 YUYU MICHELIN XD  - Todos los derechos reservados</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
